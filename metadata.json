@@ -1,0 +1,6 @@
+{
+  "name": "ALICE NEXUS",
+  "description": "ALICE (Advanced Learning Intelligent Companion Engine) — Personal multilingual AI companion, programming studio, defensive cybersecurity SOC, creative studio, voice assistant, and file manager for Ozayer Jan.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
